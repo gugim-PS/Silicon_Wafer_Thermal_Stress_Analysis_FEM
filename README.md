@@ -152,7 +152,9 @@ The original archived 163°C element maximum was 4.219736 MPa. The reproduced re
 Install the dependencies and run the solver:
 
 ```bash
-pip install -r requirements.txt
+numpy
+scipy
+matplotlib
 python wafer_thermal_fem.py
 ```
 
