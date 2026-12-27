@@ -1,3 +1,4 @@
+// Silicon wafer thermal stress FEM solver
 // Steady-state thermal and plane-stress FEM of a silicon wafer in a 163 C bath.
 // Original Python mesh and CST discretization; SI units for assembly.
 // Armadillo / SuperLU sparse direct solves; VTK legacy ASCII output (no VTK library).
